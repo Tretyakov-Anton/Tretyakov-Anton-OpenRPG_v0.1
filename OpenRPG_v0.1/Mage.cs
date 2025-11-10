@@ -6,7 +6,7 @@ public class Mage:Character
     private int _health = 80;
     public override void Attack(Character Goal)
     {
-        Console.WriteLine("Атакует Маг");
+        Console.WriteLine($"Атакует Маг по {Goal.Name()}");
         Goal.TakeDamage(_damage, this);
     }
     public override void TakeDamage(int damage, Character Goal)

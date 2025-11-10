@@ -6,7 +6,7 @@ public class Warrior : Character
     private int _health = 120;
     public override void Attack(Character Goal)
     {
-        Console.WriteLine("Атакует Воин");
+        Console.WriteLine($"Атакует Воин по {Goal.Name()}");
         Goal.TakeDamage(_damage, this);
     }
     public override void TakeDamage(int damage,Character Goal)

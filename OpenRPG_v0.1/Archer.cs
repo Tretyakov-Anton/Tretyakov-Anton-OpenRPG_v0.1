@@ -5,7 +5,7 @@ public class Archer : Character
     private int _health = 70;
     public override void Attack(Character Goal)
     {
-        Console.WriteLine("Атакует Лучник");
+        Console.WriteLine($"Атакует Лучник по {Goal.Name()}");
         Goal.TakeDamage(_damage, this);
     }
     public override void TakeDamage(int damage,Character Goal)
