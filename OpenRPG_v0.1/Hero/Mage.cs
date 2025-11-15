@@ -1,6 +1,6 @@
 ﻿namespace OpenRPG_v0._1;
 
-public class Mage:Character
+public class Mage : Character
 {
     private int _damage = 50;
     private int _health = 80;
