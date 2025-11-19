@@ -5,5 +5,4 @@ public interface IItem
     public string Name { get; }
     public int Value { get; }
     public void Use(Character character);
-    
 }
