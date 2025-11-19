@@ -1,12 +1,11 @@
 ﻿namespace OpenRPG_v0._1;
-
-public class Warrior : Character
+public class Archer : Character
 {
-    private int _damage = 30;
-    private int _health = 120;
+    private int _damage = 25;
+    private int _health = 70;
     public override void Attack(Character Goal)
     {
-        Console.WriteLine("Атакует Воин");
+        Console.WriteLine($"Атакует Лучник по {Goal.Name()}");
         Goal.TakeDamage(_damage, this);
     }
     public override void TakeDamage(int damage,Character Goal)
@@ -23,10 +22,10 @@ public class Warrior : Character
     }
     public override int Health()
     { 
-       return _health;
+        return _health;
     }
     public override string Name()
     {
-        return "Warrior";
+        return "Archer";
     }
 }

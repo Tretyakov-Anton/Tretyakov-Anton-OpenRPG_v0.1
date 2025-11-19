@@ -12,3 +12,4 @@ D:\SharpProject\OpenRPG_v0.1\OpenRPG_v0.1\obj\Debug\net9.0\refint\OpenRPG_v0.1.d
 D:\SharpProject\OpenRPG_v0.1\OpenRPG_v0.1\obj\Debug\net9.0\OpenRPG_v0.1.pdb
 D:\SharpProject\OpenRPG_v0.1\OpenRPG_v0.1\obj\Debug\net9.0\OpenRPG_v0.1.genruntimeconfig.cache
 D:\SharpProject\OpenRPG_v0.1\OpenRPG_v0.1\obj\Debug\net9.0\ref\OpenRPG_v0.1.dll
+D:\SharpProject\OpenRPG_v0.1\OpenRPG_v0.1\obj\Debug\net9.0\OpenRPG_v0.1.sourcelink.json

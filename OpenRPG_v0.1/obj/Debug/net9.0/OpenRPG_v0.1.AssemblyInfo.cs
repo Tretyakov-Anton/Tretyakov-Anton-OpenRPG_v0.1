@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OpenRPG_v0.1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+656e6b6eb87f2c04c513878fb8ae86ecf54f10ba")]
 [assembly: System.Reflection.AssemblyProductAttribute("OpenRPG_v0.1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OpenRPG_v0.1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
